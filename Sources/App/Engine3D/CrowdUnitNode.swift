@@ -45,6 +45,7 @@ final class CrowdUnitSharedGeometry {
 
 final class CrowdUnitNode: SCNNode {
     let isEnemy: Bool
+    private let baseScale: Float
 
     private let bodyPivot = SCNNode()
     private let torsoNode: SCNNode
@@ -65,6 +66,7 @@ final class CrowdUnitNode: SCNNode {
 
     init(isEnemy: Bool, skin: SquadSkin? = nil, isLeader: Bool = false) {
         self.isEnemy = isEnemy
+        self.baseScale = isLeader ? 1.18 : 1.0
         let geo = CrowdUnitSharedGeometry.shared
 
         torsoNode = SCNNode(geometry: geo.torsoGeo.copy() as? SCNGeometry)
@@ -76,8 +78,7 @@ final class CrowdUnitNode: SCNNode {
 
         super.init()
 
-        let scaleFactor: Float = isLeader ? 1.18 : 1.0
-        self.simdScale = SIMD3<Float>(repeating: scaleFactor)
+        self.simdScale = SIMD3<Float>(repeating: baseScale)
 
         bodyPivot.simdPosition = SIMD3<Float>(0, 0.44, 0)
         addChildNode(bodyPivot)
@@ -230,8 +231,10 @@ final class CrowdUnitNode: SCNNode {
         bodyPivot.simdEulerAngles = SIMD3<Float>(0.10, 0, -leanX * 0.18)
 
         if spawnPopTimer > 0 {
-            let s = 1.0 + sin(spawnPopTimer * .pi) * 0.28
+            let s = baseScale * (1.0 + sin(spawnPopTimer * .pi) * 0.28)
             self.simdScale = SIMD3<Float>(repeating: s)
+        } else if self.simdScale.x != baseScale {
+            self.simdScale = SIMD3<Float>(repeating: baseScale)
         }
     }
 
