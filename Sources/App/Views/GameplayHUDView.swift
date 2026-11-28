@@ -48,7 +48,7 @@ struct GameplayHUDView: View {
                                             endPoint: .trailing
                                         )
                                     )
-                                    .frame(width: max(10, geo.size.width * coordinator.hud.progress), height: 10)
+                                    .frame(width: max(10, geo.size.width * CGFloat(coordinator.hud.progress)), height: 10)
                             }
                         }
                         .frame(height: 10)
@@ -95,7 +95,7 @@ struct GameplayHUDView: View {
                                             endPoint: .trailing
                                         )
                                     )
-                                    .frame(width: max(0, geo.size.width * ratio))
+                                    .frame(width: max(0, geo.size.width * CGFloat(ratio)))
                             }
                         }
                         .frame(height: 12)
