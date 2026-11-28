@@ -1,1 +1,69 @@
+name: Build HLFx Masters iOS IPA
 
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      bundle_id:
+        description: "Bundle Identifier personnalisé (ex: com.monnom.hlfxmasters)"
+        required: false
+        default: "com.hlfx.masters"
+        type: string
+      display_name:
+        description: "Nom affiché sur l'écran d'accueil iPhone"
+        required: false
+        default: "HLFx Masters"
+        type: string
+      version:
+        description: "Version marketing (CFBundleShortVersionString)"
+        required: false
+        default: "1.0.0"
+        type: string
+
+jobs:
+  build-and-package-ipa:
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+
+      - name: Customize Bundle ID if provided
+        run: |
+          BUNDLE_ID="${{ github.event.inputs.bundle_id || 'com.hlfx.masters' }}"
+          DISPLAY_NAME="${{ github.event.inputs.display_name || 'HLFx Masters' }}"
+          VERSION="${{ github.event.inputs.version || '1.0.0' }}"
+          python3 scripts/customize_bundle_id.py \
+            --bundle-id "$BUNDLE_ID" \
+            --display-name "$DISPLAY_NAME" \
+            --version "$VERSION"
+
+      - name: Run Unit Tests on iOS Simulator
+        run: |
+          SIM_ID=$(xcrun simctl list devices available iPhone -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next((x['udid'] for k in sorted(d.keys(), reverse=True) for x in d[k] if x.get('isAvailable') and 'iPhone' in x.get('name','')), ''))")
+          echo "Using Simulator UDID: $SIM_ID"
+          xcodebuild test \
+            -project HLFxMasters.xcodeproj \
+            -scheme HLFxMasters \
+            -destination "platform=iOS Simulator,id=$SIM_ID" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Build arm64 iOS App & Package IPA (ESign / TrollStore / AltStore / Sideloadly)
+        run: |
+          chmod +x scripts/package_unsigned_ipa.sh
+          ./scripts/package_unsigned_ipa.sh
+
+      - name: Upload HLFxMasters IPAs
+        uses: actions/upload-artifact@v4
+        with:
+          name: HLFxMasters-IPAs
+          path: |
+            build/ipa/HLFxMasters-unsigned.ipa
+            build/ipa/HLFxMasters-trollstore-adhoc.ipa
+          if-no-files-found: error
