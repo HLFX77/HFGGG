@@ -33,7 +33,7 @@ public struct LevelCatalog {
         var coinID = 1
 
         // Deterministic seeded variation per level
-        var seed = UInt64(number &* 2654435761)
+        var seed = UInt64(bitPattern: Int64(number)) &* 2654435761
         func nextRand() -> Double {
             seed = seed &* 6364136223846793005 &+ 1442695040888963407
             return Double((seed >> 33) & 0xFFFF) / 65536.0
@@ -60,7 +60,7 @@ public struct LevelCatalog {
             gateID += 1
 
             // 2. Coin row enticing player across lanes
-            let coinLane: Float = (nextRand() - 0.5) * 5.2
+            let coinLane = Float((nextRand() - 0.5) * 5.2)
             coins.append(
                 CoinRowSpec(
                     id: coinID,
