@@ -2,7 +2,7 @@ import Foundation
 import SceneKit
 import UIKit
 
-struct HUDStateSnapshot: Equatable {
+struct HUDStateSnapshot: Equatable, Sendable {
     let squadCount: Int
     let progress: Double
     let coinsInRun: Int
@@ -744,8 +744,10 @@ final class GameSceneController: NSObject, SCNSceneRendererDelegate {
 
         if shakeIntensity > 0.001 {
             shakeIntensity = max(0, shakeIntensity - dt * 1.4)
-            targetCamPos.x += Float.random(in: -shakeIntensity...shakeIntensity)
-            targetCamPos.y += Float.random(in: -shakeIntensity...shakeIntensity) * 0.6
+            if shakeIntensity > 0.001 {
+                targetCamPos.x += Float.random(in: -shakeIntensity...shakeIntensity)
+                targetCamPos.y += Float.random(in: -shakeIntensity...shakeIntensity) * 0.6
+            }
         }
 
         cameraNode.simdPosition += (targetCamPos - cameraNode.simdPosition) * min(1.0, 9.5 * dt)
