@@ -1,0 +1,624 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		862F6156AD0CA30030A59D46 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B7BD767702A0B7A7BB36454 /* HapticManager.swift */; };
+		CB48682A3EC5282F74E040D1 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 154F62F1FEB26929139D1010 /* SoundManager.swift */; };
+		F3611BF6AA4859C3C201AE74 /* BossNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6785C74E0A0FEB173987E4D5 /* BossNode.swift */; };
+		9B5CB1049C53B1173831EBFE /* CrowdUnitNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7E96E8BAFD42F3653A40F4E /* CrowdUnitNode.swift */; };
+		503C506F4B5AD892529F9ED9 /* GameSceneController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D98A08EFEBFD4416386BADEB /* GameSceneController.swift */; };
+		C2258BE823AB694094AADC61 /* MaterialLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4F9A3973053A71765000F35 /* MaterialLibrary.swift */; };
+		8416B6F758A4A776C7DF3C69 /* ObjMeshLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F2B74137C80E4DA7B592C5 /* ObjMeshLoader.swift */; };
+		ADF1BED4D73911F59CD4A6E2 /* TrackBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D52738C079E34E4AC9FC7612 /* TrackBuilder.swift */; };
+		E19B09DFB5CF80404A30D2B0 /* VFXFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A2898FE6C97BBBF8408CFB5 /* VFXFactory.swift */; };
+		91AC424CC9408EDAA03B053E /* HLFxMastersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D73B299D9B56AFF5DDF37819 /* HLFxMastersApp.swift */; };
+		16BBDF6F9253EFD13899D1CC /* GameCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0499C13C02539C7944157E /* GameCoordinator.swift */; };
+		D364F3292F1C8194F11F21F3 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E536BE639E1AAE7CC34A3F21 /* DesignSystem.swift */; };
+		0C6F6AF8DFE7910C32EABF06 /* GameplayContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD828DF82AB42ED2C7AFDCF /* GameplayContainerView.swift */; };
+		E6438B35191BC778CACEAD9A /* GameplayHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70846D03AEFD97BDE43D319 /* GameplayHUDView.swift */; };
+		E5B67B08C368501EF3B8A806 /* LevelSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A040CD8197E450079CB4106F /* LevelSelectView.swift */; };
+		919769FD2F2E143DB95C8AA6 /* MainMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83333E960B8BDC005431C646 /* MainMenuView.swift */; };
+		4CA0A040EEBA95B1A7FC8C30 /* ResultOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7614E9E92F8D253CCD02903A /* ResultOverlayView.swift */; };
+		13C5F8CC0AFFA459B0A6D749 /* RewardsAchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA627D1488CD18F93983CAE5 /* RewardsAchievementsView.swift */; };
+		9947E8202F71BB210F8551A9 /* SettingsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A4D71B0F4250CDEF4A17767 /* SettingsSheetView.swift */; };
+		C434CFFA723532568D740F12 /* UpgradesShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEA45F44656C873C25A51013 /* UpgradesShopView.swift */; };
+		DF657BD7C4CC2D306B60E659 /* CrowdMathEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2607981AFA0184506B686112 /* CrowdMathEngine.swift */; };
+		2E5B0E895151C142DF71D9A2 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7117042F27F3D19071101A2A /* GameModels.swift */; };
+		02345B813A2AD27306A0B515 /* LevelCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2227F337CC263144C5ACF4B /* LevelCatalog.swift */; };
+		79781CDD5084FD5CC80CC4C0 /* PlayerProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D9A86EA0DAA93F4AA54C29D /* PlayerProfileStore.swift */; };
+		ABD3B32C5846666ABFED0364 /* UpgradeSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B534D18AE00CDA409EF31C7F /* UpgradeSystem.swift */; };
+		30C562BE5A6B905810181E62 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C23C61CC5814111B3A226CCB /* Assets.xcassets */; };
+		F96910562AC7B52EDA7498B2 /* boss_axe.obj in Resources */ = {isa = PBXBuildFile; fileRef = 38F2F758432336CFC3F1B9C2 /* boss_axe.obj */; };
+		192EAECC7E3C4AE458597385 /* boss_helmet.obj in Resources */ = {isa = PBXBuildFile; fileRef = 0174798DEA9140630D475A8C /* boss_helmet.obj */; };
+		363717367D3923C55AEFB3BD /* castle_gate.obj in Resources */ = {isa = PBXBuildFile; fileRef = 9F7512EABD827B15CBE24BD5 /* castle_gate.obj */; };
+		D3F8A49A5191CAC9FAAA3641 /* coin_medallion.obj in Resources */ = {isa = PBXBuildFile; fileRef = DF1A9B34BDB046803FAD3AC9 /* coin_medallion.obj */; };
+		1504C73552ECE159F2BA73DD /* saw_blade.obj in Resources */ = {isa = PBXBuildFile; fileRef = 0D618339531BE006177B88D4 /* saw_blade.obj */; };
+		FC2F74AF9AD0C896686C8F63 /* warhammer.obj in Resources */ = {isa = PBXBuildFile; fileRef = E41BC401CB73762211E7E606 /* warhammer.obj */; };
+		4D22664273BDBAFA780BD440 /* warrior_helmet.obj in Resources */ = {isa = PBXBuildFile; fileRef = FF245C0BC924E263BEE3FF17 /* warrior_helmet.obj */; };
+		5ED98CAC3D9C9F16143A4C7E /* warrior_shield.obj in Resources */ = {isa = PBXBuildFile; fileRef = 979D84E5A7851D7889ABCC0B /* warrior_shield.obj */; };
+		096406B001E0BFEFFB4BABBE /* warrior_sword.obj in Resources */ = {isa = PBXBuildFile; fileRef = DA91CF82836E215E39784069 /* warrior_sword.obj */; };
+		8B8467088308CB6FEA499D8A /* coin_gold.png in Resources */ = {isa = PBXBuildFile; fileRef = B7084C1CE139AA1B560AA650 /* coin_gold.png */; };
+		4C60C02F176FE5AAA3D5CB93 /* finish_checker.png in Resources */ = {isa = PBXBuildFile; fileRef = 94F296E57C26B9F126C41CD5 /* finish_checker.png */; };
+		F6004A1E3A09DC4DA10EFA5F /* hazard_stripes.png in Resources */ = {isa = PBXBuildFile; fileRef = E16BBD683B015726FAF53D93 /* hazard_stripes.png */; };
+		7E704BBCCE769EB5EDDDA1E1 /* track_albedo.png in Resources */ = {isa = PBXBuildFile; fileRef = 2C675A43135C6118C8CF203C /* track_albedo.png */; };
+		1F063E53762D3E1EEF21A3C4 /* bgm_loop.wav in Resources */ = {isa = PBXBuildFile; fileRef = D466A9EF95823FF98B095CF4 /* bgm_loop.wav */; };
+		0D7A34BF3A0B52CCCB968851 /* boss_slam.wav in Resources */ = {isa = PBXBuildFile; fileRef = C602EB2DCF2C990D4F28CDFD /* boss_slam.wav */; };
+		0B095CD86AF312C1A96957BC /* button_tap.wav in Resources */ = {isa = PBXBuildFile; fileRef = 09C8E9185EAFC1B63E3B3115 /* button_tap.wav */; };
+		7DFC412C1855B6C6FCFD4036 /* coin_pickup.wav in Resources */ = {isa = PBXBuildFile; fileRef = FFBD48469FD555E1A4BACDE6 /* coin_pickup.wav */; };
+		00B7E979C40355D10C0F6667 /* defeat_sting.wav in Resources */ = {isa = PBXBuildFile; fileRef = 702FA6C8BEF1270705D91DEE /* defeat_sting.wav */; };
+		70DC479B748C8294ACC12CF7 /* gate_bad.wav in Resources */ = {isa = PBXBuildFile; fileRef = B468D062DEF95DE2F4BB9968 /* gate_bad.wav */; };
+		B391CBFEF87D1B2CB4C29359 /* gate_good.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3BA55C7D9665E18AA45606CE /* gate_good.wav */; };
+		4E29A6B9D05936DCE1F7F22D /* hit_clash.wav in Resources */ = {isa = PBXBuildFile; fileRef = B7ABDAB2B2B6C394DA521E1A /* hit_clash.wav */; };
+		3D6326BB9C2A16B3524E6B60 /* soldier_pop.wav in Resources */ = {isa = PBXBuildFile; fileRef = F1A3011790AED24357EB6FC8 /* soldier_pop.wav */; };
+		947A5A77396288349AAFF392 /* upgrade_buy.wav in Resources */ = {isa = PBXBuildFile; fileRef = 94298C6C4B5C737178EBC9E0 /* upgrade_buy.wav */; };
+		0520EF1FA2C3940DCC5D2CC5 /* victory_fanfare.wav in Resources */ = {isa = PBXBuildFile; fileRef = 62DE1BB2DD49CABA2103F302 /* victory_fanfare.wav */; };
+		5AF0A390AABD1BC54E00FDCE /* CrowdMathEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E6ADDCFB008EEBE455D61AD /* CrowdMathEngineTests.swift */; };
+		C6A116E45A85A38C632241BE /* LevelCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46B663ED91810A43A69EFA6D /* LevelCatalogTests.swift */; };
+		EF8FB53C226818863D1EBA19 /* PlayerProfileStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB32B4450CE4528D9067CDA /* PlayerProfileStoreTests.swift */; };
+		2429BF03E7D24F7CDE6EC110 /* UpgradeSystemTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 605CEC5B4C53715FD41AA0E1 /* UpgradeSystemTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F1981E74AB3786725C5F3BF1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 92270B234B637BFA41690161 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71398E3CBD9F1C14B45821B8;
+			remoteInfo = HLFxMasters;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		8B7BD767702A0B7A7BB36454 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HapticManager.swift"; path = "Sources/App/Audio/HapticManager.swift"; sourceTree = "<group>"; };
+		154F62F1FEB26929139D1010 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SoundManager.swift"; path = "Sources/App/Audio/SoundManager.swift"; sourceTree = "<group>"; };
+		6785C74E0A0FEB173987E4D5 /* BossNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BossNode.swift"; path = "Sources/App/Engine3D/BossNode.swift"; sourceTree = "<group>"; };
+		E7E96E8BAFD42F3653A40F4E /* CrowdUnitNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CrowdUnitNode.swift"; path = "Sources/App/Engine3D/CrowdUnitNode.swift"; sourceTree = "<group>"; };
+		D98A08EFEBFD4416386BADEB /* GameSceneController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameSceneController.swift"; path = "Sources/App/Engine3D/GameSceneController.swift"; sourceTree = "<group>"; };
+		C4F9A3973053A71765000F35 /* MaterialLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MaterialLibrary.swift"; path = "Sources/App/Engine3D/MaterialLibrary.swift"; sourceTree = "<group>"; };
+		03F2B74137C80E4DA7B592C5 /* ObjMeshLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ObjMeshLoader.swift"; path = "Sources/App/Engine3D/ObjMeshLoader.swift"; sourceTree = "<group>"; };
+		D52738C079E34E4AC9FC7612 /* TrackBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TrackBuilder.swift"; path = "Sources/App/Engine3D/TrackBuilder.swift"; sourceTree = "<group>"; };
+		5A2898FE6C97BBBF8408CFB5 /* VFXFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VFXFactory.swift"; path = "Sources/App/Engine3D/VFXFactory.swift"; sourceTree = "<group>"; };
+		D73B299D9B56AFF5DDF37819 /* HLFxMastersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HLFxMastersApp.swift"; path = "Sources/App/HLFxMastersApp.swift"; sourceTree = "<group>"; };
+		8E0499C13C02539C7944157E /* GameCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameCoordinator.swift"; path = "Sources/App/ViewModels/GameCoordinator.swift"; sourceTree = "<group>"; };
+		E536BE639E1AAE7CC34A3F21 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DesignSystem.swift"; path = "Sources/App/Views/DesignSystem.swift"; sourceTree = "<group>"; };
+		7DD828DF82AB42ED2C7AFDCF /* GameplayContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameplayContainerView.swift"; path = "Sources/App/Views/GameplayContainerView.swift"; sourceTree = "<group>"; };
+		D70846D03AEFD97BDE43D319 /* GameplayHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameplayHUDView.swift"; path = "Sources/App/Views/GameplayHUDView.swift"; sourceTree = "<group>"; };
+		A040CD8197E450079CB4106F /* LevelSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LevelSelectView.swift"; path = "Sources/App/Views/LevelSelectView.swift"; sourceTree = "<group>"; };
+		83333E960B8BDC005431C646 /* MainMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainMenuView.swift"; path = "Sources/App/Views/MainMenuView.swift"; sourceTree = "<group>"; };
+		7614E9E92F8D253CCD02903A /* ResultOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ResultOverlayView.swift"; path = "Sources/App/Views/ResultOverlayView.swift"; sourceTree = "<group>"; };
+		FA627D1488CD18F93983CAE5 /* RewardsAchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RewardsAchievementsView.swift"; path = "Sources/App/Views/RewardsAchievementsView.swift"; sourceTree = "<group>"; };
+		8A4D71B0F4250CDEF4A17767 /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsSheetView.swift"; path = "Sources/App/Views/SettingsSheetView.swift"; sourceTree = "<group>"; };
+		FEA45F44656C873C25A51013 /* UpgradesShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UpgradesShopView.swift"; path = "Sources/App/Views/UpgradesShopView.swift"; sourceTree = "<group>"; };
+		2607981AFA0184506B686112 /* CrowdMathEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CrowdMathEngine.swift"; path = "Sources/Core/CrowdMathEngine.swift"; sourceTree = "<group>"; };
+		7117042F27F3D19071101A2A /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameModels.swift"; path = "Sources/Core/GameModels.swift"; sourceTree = "<group>"; };
+		F2227F337CC263144C5ACF4B /* LevelCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LevelCatalog.swift"; path = "Sources/Core/LevelCatalog.swift"; sourceTree = "<group>"; };
+		2D9A86EA0DAA93F4AA54C29D /* PlayerProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PlayerProfileStore.swift"; path = "Sources/Core/PlayerProfileStore.swift"; sourceTree = "<group>"; };
+		B534D18AE00CDA409EF31C7F /* UpgradeSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UpgradeSystem.swift"; path = "Sources/Core/UpgradeSystem.swift"; sourceTree = "<group>"; };
+		0E6ADDCFB008EEBE455D61AD /* CrowdMathEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CrowdMathEngineTests.swift"; path = "Tests/HLFxMastersTests/CrowdMathEngineTests.swift"; sourceTree = "<group>"; };
+		46B663ED91810A43A69EFA6D /* LevelCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LevelCatalogTests.swift"; path = "Tests/HLFxMastersTests/LevelCatalogTests.swift"; sourceTree = "<group>"; };
+		5DB32B4450CE4528D9067CDA /* PlayerProfileStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PlayerProfileStoreTests.swift"; path = "Tests/HLFxMastersTests/PlayerProfileStoreTests.swift"; sourceTree = "<group>"; };
+		605CEC5B4C53715FD41AA0E1 /* UpgradeSystemTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UpgradeSystemTests.swift"; path = "Tests/HLFxMastersTests/UpgradeSystemTests.swift"; sourceTree = "<group>"; };
+		C23C61CC5814111B3A226CCB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "Sources/App/Assets.xcassets"; sourceTree = "<group>"; };
+		38F2F758432336CFC3F1B9C2 /* boss_axe.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "boss_axe.obj"; path = "Resources/Models/boss_axe.obj"; sourceTree = "<group>"; };
+		0174798DEA9140630D475A8C /* boss_helmet.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "boss_helmet.obj"; path = "Resources/Models/boss_helmet.obj"; sourceTree = "<group>"; };
+		9F7512EABD827B15CBE24BD5 /* castle_gate.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "castle_gate.obj"; path = "Resources/Models/castle_gate.obj"; sourceTree = "<group>"; };
+		DF1A9B34BDB046803FAD3AC9 /* coin_medallion.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "coin_medallion.obj"; path = "Resources/Models/coin_medallion.obj"; sourceTree = "<group>"; };
+		0D618339531BE006177B88D4 /* saw_blade.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "saw_blade.obj"; path = "Resources/Models/saw_blade.obj"; sourceTree = "<group>"; };
+		E41BC401CB73762211E7E606 /* warhammer.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "warhammer.obj"; path = "Resources/Models/warhammer.obj"; sourceTree = "<group>"; };
+		FF245C0BC924E263BEE3FF17 /* warrior_helmet.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "warrior_helmet.obj"; path = "Resources/Models/warrior_helmet.obj"; sourceTree = "<group>"; };
+		979D84E5A7851D7889ABCC0B /* warrior_shield.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "warrior_shield.obj"; path = "Resources/Models/warrior_shield.obj"; sourceTree = "<group>"; };
+		DA91CF82836E215E39784069 /* warrior_sword.obj */ = {isa = PBXFileReference; lastKnownFileType = text; name = "warrior_sword.obj"; path = "Resources/Models/warrior_sword.obj"; sourceTree = "<group>"; };
+		B7084C1CE139AA1B560AA650 /* coin_gold.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "coin_gold.png"; path = "Resources/Textures/coin_gold.png"; sourceTree = "<group>"; };
+		94F296E57C26B9F126C41CD5 /* finish_checker.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "finish_checker.png"; path = "Resources/Textures/finish_checker.png"; sourceTree = "<group>"; };
+		E16BBD683B015726FAF53D93 /* hazard_stripes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "hazard_stripes.png"; path = "Resources/Textures/hazard_stripes.png"; sourceTree = "<group>"; };
+		2C675A43135C6118C8CF203C /* track_albedo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "track_albedo.png"; path = "Resources/Textures/track_albedo.png"; sourceTree = "<group>"; };
+		D466A9EF95823FF98B095CF4 /* bgm_loop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "bgm_loop.wav"; path = "Resources/Audio/bgm_loop.wav"; sourceTree = "<group>"; };
+		C602EB2DCF2C990D4F28CDFD /* boss_slam.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "boss_slam.wav"; path = "Resources/Audio/boss_slam.wav"; sourceTree = "<group>"; };
+		09C8E9185EAFC1B63E3B3115 /* button_tap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "button_tap.wav"; path = "Resources/Audio/button_tap.wav"; sourceTree = "<group>"; };
+		FFBD48469FD555E1A4BACDE6 /* coin_pickup.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "coin_pickup.wav"; path = "Resources/Audio/coin_pickup.wav"; sourceTree = "<group>"; };
+		702FA6C8BEF1270705D91DEE /* defeat_sting.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "defeat_sting.wav"; path = "Resources/Audio/defeat_sting.wav"; sourceTree = "<group>"; };
+		B468D062DEF95DE2F4BB9968 /* gate_bad.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "gate_bad.wav"; path = "Resources/Audio/gate_bad.wav"; sourceTree = "<group>"; };
+		3BA55C7D9665E18AA45606CE /* gate_good.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "gate_good.wav"; path = "Resources/Audio/gate_good.wav"; sourceTree = "<group>"; };
+		B7ABDAB2B2B6C394DA521E1A /* hit_clash.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "hit_clash.wav"; path = "Resources/Audio/hit_clash.wav"; sourceTree = "<group>"; };
+		F1A3011790AED24357EB6FC8 /* soldier_pop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "soldier_pop.wav"; path = "Resources/Audio/soldier_pop.wav"; sourceTree = "<group>"; };
+		94298C6C4B5C737178EBC9E0 /* upgrade_buy.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "upgrade_buy.wav"; path = "Resources/Audio/upgrade_buy.wav"; sourceTree = "<group>"; };
+		62DE1BB2DD49CABA2103F302 /* victory_fanfare.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "victory_fanfare.wav"; path = "Resources/Audio/victory_fanfare.wav"; sourceTree = "<group>"; };
+		D2B1DE25969DBD12FBAD6CC5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Sources/App/Info.plist"; sourceTree = "<group>"; };
+		14D4990F021E7015AA5DA504 /* HLFxMasters.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = "HLFxMasters.entitlements"; path = "Sources/App/HLFxMasters.entitlements"; sourceTree = "<group>"; };
+		05560519F904039D3CBC22AD /* ExportOptions.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "ExportOptions.plist"; path = "ExportOptions.plist"; sourceTree = "<group>"; };
+		B4D5C4CF755002092CD2AC5D /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text; name = "project.yml"; path = "project.yml"; sourceTree = "<group>"; };
+		B66BCDC810D3FCEA23D284EF /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = "README.md"; path = "README.md"; sourceTree = "<group>"; };
+		670123DECEED32F9453E8EAA /* HLFxMasters.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HLFxMasters.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DEE32186BC0ABF91442D31B /* HLFxMastersTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HLFxMastersTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6B208DB47DA230159E08E40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DF891E785808226D241F246E /* HLFxMasters */ = {
+			isa = PBXGroup;
+			children = (
+				B4D5C4CF755002092CD2AC5D /* project.yml */,
+				05560519F904039D3CBC22AD /* ExportOptions.plist */,
+				B66BCDC810D3FCEA23D284EF /* README.md */,
+				A9012353AFD6A66EB75D4BE2 /* Sources */,
+				A024F06580C79B7582C3806A /* Resources */,
+				156052F04525D0F710673CF0 /* Tests */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			name = "HLFxMasters";
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				670123DECEED32F9453E8EAA /* HLFxMasters.app */,
+				0DEE32186BC0ABF91442D31B /* HLFxMastersTests.xctest */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		A9012353AFD6A66EB75D4BE2 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7898CF8087F127C2DF6744B8 /* Core */,
+				91468586F9881985D065A03B /* App */,
+			);
+			name = "Sources";
+			sourceTree = "<group>";
+		};
+		7898CF8087F127C2DF6744B8 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				2607981AFA0184506B686112 /* CrowdMathEngine.swift */,
+				7117042F27F3D19071101A2A /* GameModels.swift */,
+				F2227F337CC263144C5ACF4B /* LevelCatalog.swift */,
+				2D9A86EA0DAA93F4AA54C29D /* PlayerProfileStore.swift */,
+				B534D18AE00CDA409EF31C7F /* UpgradeSystem.swift */,
+			);
+			name = "Core";
+			sourceTree = "<group>";
+		};
+		91468586F9881985D065A03B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8B7BD767702A0B7A7BB36454 /* HapticManager.swift */,
+				154F62F1FEB26929139D1010 /* SoundManager.swift */,
+				6785C74E0A0FEB173987E4D5 /* BossNode.swift */,
+				E7E96E8BAFD42F3653A40F4E /* CrowdUnitNode.swift */,
+				D98A08EFEBFD4416386BADEB /* GameSceneController.swift */,
+				C4F9A3973053A71765000F35 /* MaterialLibrary.swift */,
+				03F2B74137C80E4DA7B592C5 /* ObjMeshLoader.swift */,
+				D52738C079E34E4AC9FC7612 /* TrackBuilder.swift */,
+				5A2898FE6C97BBBF8408CFB5 /* VFXFactory.swift */,
+				D73B299D9B56AFF5DDF37819 /* HLFxMastersApp.swift */,
+				8E0499C13C02539C7944157E /* GameCoordinator.swift */,
+				E536BE639E1AAE7CC34A3F21 /* DesignSystem.swift */,
+				7DD828DF82AB42ED2C7AFDCF /* GameplayContainerView.swift */,
+				D70846D03AEFD97BDE43D319 /* GameplayHUDView.swift */,
+				A040CD8197E450079CB4106F /* LevelSelectView.swift */,
+				83333E960B8BDC005431C646 /* MainMenuView.swift */,
+				7614E9E92F8D253CCD02903A /* ResultOverlayView.swift */,
+				FA627D1488CD18F93983CAE5 /* RewardsAchievementsView.swift */,
+				8A4D71B0F4250CDEF4A17767 /* SettingsSheetView.swift */,
+				FEA45F44656C873C25A51013 /* UpgradesShopView.swift */,
+				C23C61CC5814111B3A226CCB /* Assets.xcassets */,
+				D2B1DE25969DBD12FBAD6CC5 /* Info.plist */,
+				14D4990F021E7015AA5DA504 /* HLFxMasters.entitlements */,
+			);
+			name = "App";
+			sourceTree = "<group>";
+		};
+		A024F06580C79B7582C3806A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E7DAE765275CBB8B0D3B2B72 /* Models */,
+				C508FCE82440F16F5997398D /* Textures */,
+				ACB12ACE014AA4BFB24BD4D6 /* Audio */,
+			);
+			name = "Resources";
+			sourceTree = "<group>";
+		};
+		E7DAE765275CBB8B0D3B2B72 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				38F2F758432336CFC3F1B9C2 /* boss_axe.obj */,
+				0174798DEA9140630D475A8C /* boss_helmet.obj */,
+				9F7512EABD827B15CBE24BD5 /* castle_gate.obj */,
+				DF1A9B34BDB046803FAD3AC9 /* coin_medallion.obj */,
+				0D618339531BE006177B88D4 /* saw_blade.obj */,
+				E41BC401CB73762211E7E606 /* warhammer.obj */,
+				FF245C0BC924E263BEE3FF17 /* warrior_helmet.obj */,
+				979D84E5A7851D7889ABCC0B /* warrior_shield.obj */,
+				DA91CF82836E215E39784069 /* warrior_sword.obj */,
+			);
+			name = "Models";
+			sourceTree = "<group>";
+		};
+		C508FCE82440F16F5997398D /* Textures */ = {
+			isa = PBXGroup;
+			children = (
+				B7084C1CE139AA1B560AA650 /* coin_gold.png */,
+				94F296E57C26B9F126C41CD5 /* finish_checker.png */,
+				E16BBD683B015726FAF53D93 /* hazard_stripes.png */,
+				2C675A43135C6118C8CF203C /* track_albedo.png */,
+			);
+			name = "Textures";
+			sourceTree = "<group>";
+		};
+		ACB12ACE014AA4BFB24BD4D6 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				D466A9EF95823FF98B095CF4 /* bgm_loop.wav */,
+				C602EB2DCF2C990D4F28CDFD /* boss_slam.wav */,
+				09C8E9185EAFC1B63E3B3115 /* button_tap.wav */,
+				FFBD48469FD555E1A4BACDE6 /* coin_pickup.wav */,
+				702FA6C8BEF1270705D91DEE /* defeat_sting.wav */,
+				B468D062DEF95DE2F4BB9968 /* gate_bad.wav */,
+				3BA55C7D9665E18AA45606CE /* gate_good.wav */,
+				B7ABDAB2B2B6C394DA521E1A /* hit_clash.wav */,
+				F1A3011790AED24357EB6FC8 /* soldier_pop.wav */,
+				94298C6C4B5C737178EBC9E0 /* upgrade_buy.wav */,
+				62DE1BB2DD49CABA2103F302 /* victory_fanfare.wav */,
+			);
+			name = "Audio";
+			sourceTree = "<group>";
+		};
+		156052F04525D0F710673CF0 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				42EC32C3FCCD9F8929760556 /* HLFxMastersTests */,
+			);
+			name = "Tests";
+			sourceTree = "<group>";
+		};
+		42EC32C3FCCD9F8929760556 /* HLFxMastersTests */ = {
+			isa = PBXGroup;
+			children = (
+				0E6ADDCFB008EEBE455D61AD /* CrowdMathEngineTests.swift */,
+				46B663ED91810A43A69EFA6D /* LevelCatalogTests.swift */,
+				5DB32B4450CE4528D9067CDA /* PlayerProfileStoreTests.swift */,
+				605CEC5B4C53715FD41AA0E1 /* UpgradeSystemTests.swift */,
+			);
+			name = "HLFxMastersTests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		71398E3CBD9F1C14B45821B8 /* HLFxMasters */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A61F94440AC12E82FD024F16 /* Build configuration list for PBXNativeTarget "HLFxMasters" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HLFxMasters;
+			productName = HLFxMasters;
+			productReference = 670123DECEED32F9453E8EAA /* HLFxMasters.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BA3EAAFA93738669D0F4482F /* HLFxMastersTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D24D5C23DB8D5A53F439CE57 /* Build configuration list for PBXNativeTarget "HLFxMastersTests" */;
+			buildPhases = (
+				29BEEA3D856852A8CC3247ED /* Sources */,
+				D6B208DB47DA230159E08E40 /* Frameworks */,
+				96B4702EF39C73C4DCF44E6C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8C6CC8DB85E0E4FCFD7EC63E /* PBXTargetDependency */,
+			);
+			name = HLFxMastersTests;
+			productName = HLFxMastersTests;
+			productReference = 0DEE32186BC0ABF91442D31B /* HLFxMastersTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		92270B234B637BFA41690161 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					71398E3CBD9F1C14B45821B8 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					BA3EAAFA93738669D0F4482F = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 71398E3CBD9F1C14B45821B8;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "HLFxMasters" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				en,
+				Base,
+			);
+			mainGroup = DF891E785808226D241F246E;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71398E3CBD9F1C14B45821B8 /* HLFxMasters */,
+				BA3EAAFA93738669D0F4482F /* HLFxMastersTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30C562BE5A6B905810181E62,
+				F96910562AC7B52EDA7498B2,
+				192EAECC7E3C4AE458597385,
+				363717367D3923C55AEFB3BD,
+				D3F8A49A5191CAC9FAAA3641,
+				1504C73552ECE159F2BA73DD,
+				FC2F74AF9AD0C896686C8F63,
+				4D22664273BDBAFA780BD440,
+				5ED98CAC3D9C9F16143A4C7E,
+				096406B001E0BFEFFB4BABBE,
+				8B8467088308CB6FEA499D8A,
+				4C60C02F176FE5AAA3D5CB93,
+				F6004A1E3A09DC4DA10EFA5F,
+				7E704BBCCE769EB5EDDDA1E1,
+				1F063E53762D3E1EEF21A3C4,
+				0D7A34BF3A0B52CCCB968851,
+				0B095CD86AF312C1A96957BC,
+				7DFC412C1855B6C6FCFD4036,
+				00B7E979C40355D10C0F6667,
+				70DC479B748C8294ACC12CF7,
+				B391CBFEF87D1B2CB4C29359,
+				4E29A6B9D05936DCE1F7F22D,
+				3D6326BB9C2A16B3524E6B60,
+				947A5A77396288349AAFF392,
+				0520EF1FA2C3940DCC5D2CC5,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96B4702EF39C73C4DCF44E6C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				862F6156AD0CA30030A59D46,
+				CB48682A3EC5282F74E040D1,
+				F3611BF6AA4859C3C201AE74,
+				9B5CB1049C53B1173831EBFE,
+				503C506F4B5AD892529F9ED9,
+				C2258BE823AB694094AADC61,
+				8416B6F758A4A776C7DF3C69,
+				ADF1BED4D73911F59CD4A6E2,
+				E19B09DFB5CF80404A30D2B0,
+				91AC424CC9408EDAA03B053E,
+				16BBDF6F9253EFD13899D1CC,
+				D364F3292F1C8194F11F21F3,
+				0C6F6AF8DFE7910C32EABF06,
+				E6438B35191BC778CACEAD9A,
+				E5B67B08C368501EF3B8A806,
+				919769FD2F2E143DB95C8AA6,
+				4CA0A040EEBA95B1A7FC8C30,
+				13C5F8CC0AFFA459B0A6D749,
+				9947E8202F71BB210F8551A9,
+				C434CFFA723532568D740F12,
+				DF657BD7C4CC2D306B60E659,
+				2E5B0E895151C142DF71D9A2,
+				02345B813A2AD27306A0B515,
+				79781CDD5084FD5CC80CC4C0,
+				ABD3B32C5846666ABFED0364,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29BEEA3D856852A8CC3247ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5AF0A390AABD1BC54E00FDCE,
+				C6A116E45A85A38C632241BE,
+				EF8FB53C226818863D1EBA19,
+				2429BF03E7D24F7CDE6EC110,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8C6CC8DB85E0E4FCFD7EC63E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71398E3CBD9F1C14B45821B8 /* HLFxMasters */;
+			targetProxy = F1981E74AB3786725C5F3BF1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_BITCODE = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		191D78DC1EBEEEE6A9D82F3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/HLFxMasters.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hlfx.masters;
+				PRODUCT_NAME = HLFxMasters;
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Debug;
+		};
+		927641D136BDCDA5D911F079 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/HLFxMasters.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hlfx.masters;
+				PRODUCT_NAME = HLFxMasters;
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Release;
+		};
+		7B9C95E6E3E192784CAFBB77 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hlfx.masters.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HLFxMasters.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HLFxMasters";
+			};
+			name = Debug;
+		};
+		47F177DBA99339BFE26D2843 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hlfx.masters.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HLFxMasters.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HLFxMasters";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "HLFxMasters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A61F94440AC12E82FD024F16 /* Build configuration list for PBXNativeTarget "HLFxMasters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				191D78DC1EBEEEE6A9D82F3A /* Debug */,
+				927641D136BDCDA5D911F079 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D24D5C23DB8D5A53F439CE57 /* Build configuration list for PBXNativeTarget "HLFxMastersTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B9C95E6E3E192784CAFBB77 /* Debug */,
+				47F177DBA99339BFE26D2843 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 92270B234B637BFA41690161 /* Project object */;
+}
